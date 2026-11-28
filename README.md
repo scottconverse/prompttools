@@ -4,7 +4,7 @@ The repo-native prompt DevEx layer for AI product teams, OSS maintainers, and st
 
 <!-- Badges -->
 [![CI](https://img.shields.io/badge/CI-passing-brightgreen)]()
-[![PyPI](https://img.shields.io/badge/PyPI-v1.0.0-blue)]()
+[![PyPI](https://img.shields.io/badge/PyPI-v1.0.1-blue)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)]()
 
 ---
@@ -17,13 +17,13 @@ Each tool installs independently via pip, but they share a common foundation thr
 
 | Package | Version | Description |
 |---------|---------|-------------|
-| [prompttools-core](packages/prompttools-core/) | 1.0.0 | Shared foundation: parsing, tokenization, model profiles, config, cache, and plugin system |
-| [promptlint](packages/promptlint/) | 0.3.0 | Static analysis and linting for prompt files with fixable rules |
-| [promptfmt](packages/promptfmt/) | 1.0.0 | Auto-formatter for prompt files (whitespace, delimiters, variables, wrapping, structure) |
-| [promptcost](packages/promptcost/) | 1.0.0 | Token cost estimation, model comparison, volume projections, and budget enforcement |
-| [prompttest](packages/prompttest/) | 1.0.0 | Test framework for prompts with 15 assertion types and CI-ready output formats |
-| [promptdiff](packages/promptdiff/) | 1.0.0 | Semantic diff for prompt changes — message-level diffs, variable impact, token deltas, breaking change detection |
-| [promptvault](packages/promptvault/) | 1.0.0 | Version control and registry for prompt assets — semantic versioning, dependency resolution, lockfiles, searchable catalog |
+| [prompttools-core](packages/prompttools-core/) | 1.0.1 | Shared foundation: parsing, tokenization, model profiles, config, cache, and plugin system |
+| [promptlint](packages/promptlint/) | 0.3.1 | Static analysis and linting for prompt files with fixable rules |
+| [promptfmt](packages/promptfmt/) | 1.0.1 | Auto-formatter for prompt files (whitespace, delimiters, variables, wrapping, structure) |
+| [promptcost](packages/promptcost/) | 1.0.1 | Token cost estimation, model comparison, volume projections, and budget enforcement |
+| [prompttest](packages/prompttest/) | 1.0.1 | Test framework for prompts with 15 assertion types and CI-ready output formats |
+| [promptdiff](packages/promptdiff/) | 1.0.1 | Semantic diff for prompt changes — message-level diffs, variable impact, token deltas, breaking change detection |
+| [promptvault](packages/promptvault/) | 1.0.1 | Version control and registry for prompt assets — semantic versioning, dependency resolution, lockfiles, searchable catalog |
 
 ## Quick Start — One Command
 
