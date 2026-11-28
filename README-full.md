@@ -2,7 +2,7 @@
 
 Developer Tools for LLM Prompts: Lint, format, test, and estimate costs for your LLM prompt files.
 
-**Version:** 1.0.0
+**Version:** 1.0.1
 **Author:** Scott Converse
 **License:** MIT
 **Python:** 3.9+
@@ -34,13 +34,13 @@ Developer Tools for LLM Prompts: Lint, format, test, and estimate costs for your
 
 | Package | Version | Description |
 |---------|---------|-------------|
-| **prompttools-core** | 1.0.0 | Shared foundation: parsing, tokenization, model profiles, config, cache, plugins |
-| **promptlint** | 0.3.0 | Static analysis and linting for prompt files with fixable rules |
-| **promptfmt** | 1.0.0 | Auto-formatter (whitespace, delimiters, variables, wrapping, structure) |
-| **promptcost** | 1.0.0 | Cost estimation, model comparison, volume projections, budget enforcement |
-| **prompttest** | 1.0.0 | Test framework with 15 assertion types and CI-ready output formats |
-| **promptdiff** | 1.0.0 | Semantic diff for prompt changes — message-level diffs, variable impact, token deltas, breaking change detection |
-| **promptvault** | 1.0.0 | Version control and registry for prompt assets — semantic versioning, dependency resolution, lockfiles, searchable catalog |
+| **prompttools-core** | 1.0.1 | Shared foundation: parsing, tokenization, model profiles, config, cache, plugins |
+| **promptlint** | 0.3.1 | Static analysis and linting for prompt files with fixable rules |
+| **promptfmt** | 1.0.1 | Auto-formatter (whitespace, delimiters, variables, wrapping, structure) |
+| **promptcost** | 1.0.1 | Cost estimation, model comparison, volume projections, budget enforcement |
+| **prompttest** | 1.0.1 | Test framework with 15 assertion types and CI-ready output formats |
+| **promptdiff** | 1.0.1 | Semantic diff for prompt changes — message-level diffs, variable impact, token deltas, breaking change detection |
+| **promptvault** | 1.0.1 | Version control and registry for prompt assets — semantic versioning, dependency resolution, lockfiles, searchable catalog |
 
 All tools support four prompt file formats: YAML (`.yaml`/`.yml`), JSON (`.json`), Markdown (`.md`), and plain text (`.txt`).
 
@@ -1126,4 +1126,4 @@ A: Yes. Tools only process files with supported extensions (`.yaml`, `.yml`, `.j
 
 ---
 
-*prompttools v1.0.0 -- Author: Scott Converse -- License: MIT*
+*prompttools v1.0.1 -- Author: Scott Converse -- License: MIT*

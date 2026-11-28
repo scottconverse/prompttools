@@ -2,7 +2,7 @@
 
 Shared foundation library for the prompttools suite.
 
-[![PyPI](https://img.shields.io/badge/PyPI-v1.0.0-blue)]()
+[![PyPI](https://img.shields.io/badge/PyPI-v1.0.1-blue)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)]()
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue)]()
 
