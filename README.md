@@ -1,6 +1,6 @@
 # prompttools — Git-native CI tooling for prompt engineering
 
-The repo-native prompt DevEx layer for AI product teams, OSS maintainers, and startups that keep prompts in version control.
+prompttools helps teams that keep prompts in version control to lint, format, test and cost out LLM prompt files. [A Fork Commons project](https://forkcommons.org/projects/prompttools.html).
 
 <!-- Badges -->
 [![CI](https://img.shields.io/badge/CI-passing-brightgreen)]()
